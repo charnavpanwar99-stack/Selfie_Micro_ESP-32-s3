@@ -10,6 +10,7 @@ A compact selfie camera project built around the ESP32-S3, designed for capturin
 - Saves images to microSD or internal storage
 - Optional Wi-Fi image transfer
 - Suitable for portable and wearable builds
+- Arduino IDE(Micro Pyhton)'s link is available inside IDE
 
 ## Requirements
 
@@ -20,9 +21,3 @@ A compact selfie camera project built around the ESP32-S3, designed for capturin
 - Arduino IDE or PlatformIO
 - Optional: microSD card and SD card module
 
-## Getting Started
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/charnavpanwar99-stack/Selfie_Micro_ESP-32-s3.git
-   cd Selfie_Micro_ESP-32-s3
